@@ -27,6 +27,15 @@
       "replies": 0,
       "bounces": 0,
       "optouts": 0
+    },
+    {
+      "date": "2026-12-28",
+      "found": 8,
+      "approved": 6,
+      "sent": 0,
+      "replies": 0,
+      "bounces": 0,
+      "optouts": 0
     }
   ]
 }
